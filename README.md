@@ -63,14 +63,20 @@ Download bitstring.exe
 The input portion of your program MUST follow prompts like:
 
 CS 2130 - Computational Structures  Waldo Wildcat
+
 This program reads in the values of two sets and displays
 the results of several operations on the sets.
 
 Please enter the number of elements in set A: 3
+
 Please enter element 1: 0
+
 Please enter element 2: 23
+
 Value entered is not allowed, please try again.
+
 Please enter element 2: 2
+
 Please enter element 3: 9
 
 Please enter the number of elements in set B: 0
@@ -78,136 +84,217 @@ Please enter the number of elements in set B: 0
 The sets may contain anywhere from zero to ten elements.  You need to ensure the set element values entered are between 0 and 9, but you must not test if a value has already been entered.  Output results should be clearly displayed with appropriate labeling. An example of a typical output format is given here:
 
 Input Sets
+
 Set A = {0,1,2}
+
 Set B = {2,3,4}
 
 Complement of A = {3,4,5,6,7,8,9}
 Union of A and B = {0,1,2,3,4}
+
 Intersection of A and B = {2}
+
 Difference of A and B = {0,1}
+
 Symmetric Difference of A and B = {0,1,3,4} 
 
 Once you have completed your program and tested it with the sets above, submit your source code file for grading.
 Sets Using Bitstrings		
+
 Sets Using Bitstrings
+
 Criteria	Ratings	Pts
+
 Program compiles without errors and uses INTEGERS for the sets
 	
 10 pts
+
 Full Marks
+
 8 pts
+
 Program requires minor corrections to compile
+
 4 pts
+
 Program requires major modificaitons to compile
+
 0 pts
+
 Needs to be rewritten to use INTEGERS properly
 	
 / 10 pts
+
 Correct use of C/C++/Java statements
 	
 5 pts
+
 Full Marks
+
 3 pts
+
 Program line lengths are excessive, reducing readability
+
 0 pts
+
 No Marks
 	
 / 5 pts
+
 Program logic clear and concise
 	
 5 pts
+
 Full Marks
+
 3 pts
+
 Redundant code, poor design, lacks functions/methods
+
 2 pts
+
 Copy and paste errors, no modifications to copied code causes errors
+
 0 pts
+
 Program does not use INTEGERS
+
 Program uses an array, vector, pre-defined bit string or other language tool for the sets
 	
 / 5 pts
+
 Program appropriately commented
 	
 10 pts
+
 Full Marks
+
 8 pts
+
 Program header complete with minimal inline comments
+
 5 pts
+
 Program is missing required header comments, including name, but good inline comments
+
 3 pts
+
 Minimal header with minimal inline comments
+
 0 pts
+
 No Marks
 	
 / 10 pts
+
 Program uses INTEGERS and executes according to specifications:
 	
 6 pts
+
 Full Marks
+
 5 pts
+
 General functionality correct, with minor errors in program results
+
 4 pts
+
 Program input is poorly designed
+
 0 pts
+
 Does not execute or does not use INTEGERS
 	
 / 6 pts
+
 Accommodates appropriate range of inputs:
 	
 3 pts
+
 Full Marks
+
 0 pts
+
 No Marks
 	
 / 3 pts
+
 Outputs are formatted and easy to read:
 	
 3 pts
+
 Full Marks
+
 0 pts
+
 No Marks
 	
 / 3 pts
+
 Test Input #1 - Results are correct
 	
 2 pts
+
 Full Marks
+
 1 pts
+
 No more than two result values is incorrect
+
 0 pts
+
 No Marks
 	
 / 2 pts
+
 Test Input #2 - Results are correct
 	
 2 pts
+
 Full Marks
+
 1 pts
+
 No more than two result values is incorrect
+
 0 pts
+
 No Marks
 	
 / 2 pts
+
 Test Input #3 - Results are correct
 	
 2 pts
+
 Full Marks
+
 1 pts
+
 No more than two result values is incorrect
+
 0 pts
+
 No Marks
 	
 / 2 pts
+
 Test Input #4 - Results are correct
 	
 2 pts
+
 Full Marks
+
 1 pts
+
 No more than two result values is incorrect
+
 0 pts
+
 No Marks
 	
 / 2 pts
+
 Total Points: 0
 
 --------------------------------------------------------------------------------------------------------------------------
