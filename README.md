@@ -41,15 +41,19 @@ Note: You must use integers to represent the sets. Things that are NOT integers:
 The program will be tested with the following pairs of set data:
 
 Set A = {0 1 2 3 4 5}
+
 Set B = {3 4 5 6 7 8 9}
 
 Set A = {3 4 5 3}
+
 Set B = {1 2 3 4}
 
 Set A = {0 2 4 6 8}
+
 Set B = {1 3 5 7 9}
 
 Set A = { }
+
 Set B = {1 5 9}
 
 Input must be read from prompts on the keyboard (which can be provided through input redirection). The number of elements in the set should come first, followed by the elements in that set. Repeated elements should not cause problems and elements outside the appropriate range should generate an error message. Here is a sample program for Windows, you must run it on the command line, bitstring.exe
