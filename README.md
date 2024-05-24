@@ -5,12 +5,19 @@
 ![p](https://github.com/bell-kevin/cs2130summer2024markHusonHomework7/blob/main/picture.PNG)
 
 Program - Manipulating Bits: Sets and Set Operations
+
 Due: Tue May 28, 2024 11:59pmDue: Tue May 28, 2024 11:59pm
+
 Ungraded, 50 Possible Points50 Points Possible
+
 Attempt
+
 Submitted on May 24, 2024 1:11pmSubmitted on May 24, 2024 1:11pm
+
 NEXT UP: Review Feedback
+
 Attempt 1 Score:N/A
+
 Unlimited Attempts Allowed
 
 Purpose: To demonstrate the ability to represent data, such as sets, using bit-strings and to perform the appropriate logical operations on those representations to compute the desired results.
